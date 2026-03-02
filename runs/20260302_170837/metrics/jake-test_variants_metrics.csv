@@ -1,0 +1,6 @@
+sequence_id,original_protein,variant_number,gc_content,cai,sequence_length,protein_length
+test_variant_1,test,1,0.621259842519685,0.9683739072313436,3810,1270
+test_variant_2,test,2,0.6202099737532808,0.9752023677263836,3810,1270
+test_variant_3,test,3,0.6196850393700788,0.9759987399214938,3810,1270
+test_variant_4,test,4,0.6144356955380578,1.0,3810,1270
+test_variant_5,test,5,0.6144356955380578,1.0,3810,1270
